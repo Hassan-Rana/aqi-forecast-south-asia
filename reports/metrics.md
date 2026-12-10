@@ -1,36 +1,36 @@
 # Evaluation
 
-Test period: 2025-12-03 → 2026-12-03 (trained only on earlier data)
+Test period: 2025-12-04 → 2026-12-04 (trained only on earlier data)
 
 ### 1-day-ahead AQI
 
 | Method | MAE | RMSE | Category accuracy | MAE on festival/event days |
 |---|---|---|---|---|
-| Model (history + weather + occasions) | 22.0 | 39.4 | 72% | 26.2 |
-| Model without occasion features | 21.8 | 38.9 | 73% | 26.0 |
-| Persistence (today's AQI) | 23.9 | 43.6 | 70% | 24.2 |
-| 7-day mean | 33.5 | 57.9 | 62% | 39.2 |
+| Model (history + weather + occasions) | 21.9 | 38.5 | 73% | 24.9 |
+| Model without occasion features | 21.7 | 38.7 | 73% | 24.7 |
+| Persistence (today's AQI) | 24.0 | 43.6 | 70% | 24.2 |
+| 7-day mean | 33.6 | 58.0 | 62% | 39.2 |
 
-Per city (model, MAE): delhi 56.3, dhaka 11.5, karachi 9.4, kolkata 23.8, lahore 15.3, mumbai 15.9
+Per city (model, MAE): delhi 54.5, dhaka 11.7, karachi 9.7, kolkata 23.8, lahore 15.2, mumbai 16.4
 
 ### 2-day-ahead AQI
 
 | Method | MAE | RMSE | Category accuracy | MAE on festival/event days |
 |---|---|---|---|---|
-| Model (history + weather + occasions) | 29.1 | 50.0 | 65% | 38.8 |
-| Model without occasion features | 28.5 | 49.0 | 64% | 37.6 |
-| Persistence (today's AQI) | 35.1 | 60.9 | 61% | 39.8 |
-| 7-day mean | 36.5 | 63.1 | 60% | 42.8 |
+| Model (history + weather + occasions) | 28.9 | 49.1 | 64% | 39.1 |
+| Model without occasion features | 28.3 | 48.2 | 65% | 37.3 |
+| Persistence (today's AQI) | 35.2 | 61.1 | 60% | 39.8 |
+| 7-day mean | 36.7 | 63.3 | 60% | 42.8 |
 
-Per city (model, MAE): delhi 68.0, dhaka 15.3, karachi 11.1, kolkata 36.8, lahore 20.0, mumbai 23.4
+Per city (model, MAE): delhi 68.3, dhaka 15.6, karachi 11.4, kolkata 34.5, lahore 20.5, mumbai 22.9
 
 ### 3-day-ahead AQI
 
 | Method | MAE | RMSE | Category accuracy | MAE on festival/event days |
 |---|---|---|---|---|
-| Model (history + weather + occasions) | 31.7 | 53.8 | 61% | 44.2 |
-| Model without occasion features | 31.2 | 52.7 | 61% | 43.5 |
-| Persistence (today's AQI) | 40.6 | 69.2 | 58% | 48.5 |
-| 7-day mean | 38.3 | 65.9 | 58% | 44.3 |
+| Model (history + weather + occasions) | 32.4 | 55.7 | 61% | 45.5 |
+| Model without occasion features | 31.4 | 53.9 | 62% | 44.0 |
+| Persistence (today's AQI) | 40.8 | 69.5 | 58% | 48.5 |
+| 7-day mean | 38.4 | 66.0 | 58% | 44.3 |
 
-Per city (model, MAE): delhi 74.6, dhaka 17.1, karachi 11.7, kolkata 39.6, lahore 22.1, mumbai 25.3
+Per city (model, MAE): delhi 77.9, dhaka 17.2, karachi 11.5, kolkata 41.6, lahore 21.5, mumbai 24.9
