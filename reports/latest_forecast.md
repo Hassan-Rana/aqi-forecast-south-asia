@@ -1,24 +1,24 @@
 # Latest forecast
 
-Issued 2026-12-14 16:03 UTC.
+Issued 2026-12-15 20:36 UTC.
 
 | city    | date       |   pm2_5 |   pm10 |   aqi | category                       | scale             | drivers                                                                       |
 |:--------|:-----------|--------:|-------:|------:|:-------------------------------|:------------------|:------------------------------------------------------------------------------|
-| Delhi   | 2026-12-14 |    39.8 |   43.6 |    66 | Satisfactory                   | India NAQI (CPCB) | winter inversion season (smoke trapped near the ground)                       |
-| Delhi   | 2026-12-15 |    36.9 |   38.4 |    62 | Satisfactory                   | India NAQI (CPCB) | winter inversion season (smoke trapped near the ground); light wind (10 km/h) |
-| Delhi   | 2026-12-16 |   134.2 |  158.1 |   311 | Very Poor                      | India NAQI (CPCB) | winter inversion season (smoke trapped near the ground); light wind (5 km/h)  |
-| Lahore  | 2026-12-14 |    48.7 |   42.7 |   133 | Unhealthy for Sensitive Groups | US EPA            | winter inversion season (smoke trapped near the ground); light wind (7 km/h)  |
-| Lahore  | 2026-12-15 |    50.8 |   58   |   139 | Unhealthy for Sensitive Groups | US EPA            | winter inversion season (smoke trapped near the ground); light wind (6 km/h)  |
-| Lahore  | 2026-12-16 |   104.9 |  129.1 |   185 | Unhealthy                      | US EPA            | winter inversion season (smoke trapped near the ground); light wind (6 km/h)  |
-| Kolkata | 2026-12-14 |    59.4 |   62.4 |    99 | Satisfactory                   | India NAQI (CPCB) | winter inversion season (smoke trapped near the ground)                       |
-| Kolkata | 2026-12-15 |    71.1 |   81.3 |   137 | Moderate                       | India NAQI (CPCB) | winter inversion season (smoke trapped near the ground); light wind (7 km/h)  |
-| Kolkata | 2026-12-16 |   108.1 |  107.6 |   260 | Poor                           | India NAQI (CPCB) | winter inversion season (smoke trapped near the ground); light wind (8 km/h)  |
-| Dhaka   | 2026-12-14 |    54.4 |   60.4 |   147 | Unhealthy for Sensitive Groups | US EPA            | winter inversion season (smoke trapped near the ground); light wind (7 km/h)  |
-| Dhaka   | 2026-12-15 |    62.5 |   49.2 |   155 | Unhealthy                      | US EPA            | winter inversion season (smoke trapped near the ground); light wind (8 km/h)  |
-| Dhaka   | 2026-12-16 |   104.5 |   93.2 |   185 | Unhealthy                      | US EPA            | winter inversion season (smoke trapped near the ground); light wind (8 km/h)  |
-| Karachi | 2026-12-14 |    28.4 |   40.5 |    87 | Moderate                       | US EPA            | light wind (9 km/h)                                                           |
-| Karachi | 2026-12-15 |    23.6 |   28.4 |    78 | Moderate                       | US EPA            |                                                                               |
-| Karachi | 2026-12-16 |    31.1 |   41.2 |    92 | Moderate                       | US EPA            |                                                                               |
-| Mumbai  | 2026-12-14 |    24.2 |   35.1 |    40 | Good                           | India NAQI (CPCB) |                                                                               |
-| Mumbai  | 2026-12-15 |    26.3 |   38.2 |    44 | Good                           | India NAQI (CPCB) |                                                                               |
-| Mumbai  | 2026-12-16 |    51.4 |   55.4 |    86 | Satisfactory                   | India NAQI (CPCB) |                                                                               |
+| Delhi   | 2026-12-16 |    94.6 |   95.4 |   215 | Poor                           | India NAQI (CPCB) | winter inversion season (smoke trapped near the ground); light wind (5 km/h)  |
+| Delhi   | 2026-12-17 |    99   |   95.5 |   230 | Poor                           | India NAQI (CPCB) | winter inversion season (smoke trapped near the ground); light wind (9 km/h)  |
+| Delhi   | 2026-12-18 |   103.6 |  107.8 |   245 | Poor                           | India NAQI (CPCB) | winter inversion season (smoke trapped near the ground); light wind (10 km/h) |
+| Lahore  | 2026-12-16 |    82.8 |   88.4 |   170 | Unhealthy                      | US EPA            | winter inversion season (smoke trapped near the ground); light wind (8 km/h)  |
+| Lahore  | 2026-12-17 |   113.5 |  106.7 |   192 | Unhealthy                      | US EPA            | winter inversion season (smoke trapped near the ground); light wind (7 km/h)  |
+| Lahore  | 2026-12-18 |   126.6 |  125.1 |   201 | Very Unhealthy                 | US EPA            | winter inversion season (smoke trapped near the ground); light wind (6 km/h)  |
+| Kolkata | 2026-12-16 |    88.3 |   92.6 |   194 | Moderate                       | India NAQI (CPCB) | winter inversion season (smoke trapped near the ground); light wind (8 km/h)  |
+| Kolkata | 2026-12-17 |   141.6 |  153.9 |   317 | Very Poor                      | India NAQI (CPCB) | winter inversion season (smoke trapped near the ground); light wind (3 km/h)  |
+| Kolkata | 2026-12-18 |   127.8 |  128.2 |   306 | Very Poor                      | India NAQI (CPCB) | winter inversion season (smoke trapped near the ground); light wind (6 km/h)  |
+| Dhaka   | 2026-12-16 |    83.6 |   73.4 |   170 | Unhealthy                      | US EPA            | winter inversion season (smoke trapped near the ground); light wind (9 km/h)  |
+| Dhaka   | 2026-12-17 |    77.6 |   66.1 |   166 | Unhealthy                      | US EPA            | winter inversion season (smoke trapped near the ground); light wind (8 km/h)  |
+| Dhaka   | 2026-12-18 |    91.5 |   96   |   176 | Unhealthy                      | US EPA            | winter inversion season (smoke trapped near the ground); light wind (7 km/h)  |
+| Karachi | 2026-12-16 |    28.4 |   34.2 |    87 | Moderate                       | US EPA            |                                                                               |
+| Karachi | 2026-12-17 |    41.3 |   41.8 |   115 | Unhealthy for Sensitive Groups | US EPA            |                                                                               |
+| Karachi | 2026-12-18 |    38.8 |   44.2 |   109 | Unhealthy for Sensitive Groups | US EPA            | light wind (9 km/h)                                                           |
+| Mumbai  | 2026-12-16 |    48.1 |   48.4 |    80 | Satisfactory                   | India NAQI (CPCB) |                                                                               |
+| Mumbai  | 2026-12-17 |    53.1 |   55.3 |    89 | Satisfactory                   | India NAQI (CPCB) |                                                                               |
+| Mumbai  | 2026-12-18 |    50.6 |   48.9 |    84 | Satisfactory                   | India NAQI (CPCB) |                                                                               |
